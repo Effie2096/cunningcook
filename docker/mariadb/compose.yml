@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  mariadb:
+    image: rapidfort/mariadb-ib:latest
+    container_name: some-mariadb
+    environment:
+      MARIADB_USER: ${MARIADB_USER}
+      MARIADB_PASSWORD: ${MARIADB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD}
+    ports:
+      - "3306:3306"  # Optional: expose port to host
+    volumes:
+      - mariadb_data:/var/lib/mysql  # Optional: persist database data
+
+volumes:
+  mariadb_data:
