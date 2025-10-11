@@ -11,4 +11,4 @@ spring:
     properties:
       hibernate:
         dialect: org.hibernate.dialect.MariaDBDialect
-        format_sql: true # make SQL output pretty
+        format_sql: false # make SQL output pretty

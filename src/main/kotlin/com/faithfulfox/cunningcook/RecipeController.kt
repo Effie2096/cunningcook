@@ -8,12 +8,12 @@ import java.net.URI
 import kotlin.jvm.optionals.getOrNull
 
 @RestController
-@RequestMapping("/")
+@RequestMapping("/v1/recipes")
 class RecipeController(
     private val recipeService: RecipeService
 ) {
 
-    @GetMapping("/")
+    @GetMapping("")
     fun loadRecipes(): ResponseEntity<List<RecipeDto>> =
         ResponseEntity.ok(recipeService.getRecipes())
 
