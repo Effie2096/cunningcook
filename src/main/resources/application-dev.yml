@@ -4,7 +4,6 @@ spring:
     url: "jdbc:mariadb://localhost:3306/recipesdb"
     username: "admin"
     password: ${MARIADB_PASSWORD}
-    driver-class-name: org.mariadb.jdbc.Driver
   jpa:
     hibernate:
       ddl-auto: update  # or "validate" / "create-drop" / "none"
